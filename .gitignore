@@ -1,0 +1,24 @@
+# Python / Jupyter general ignores
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# Ignore common data and model folders
+data/
+datasets/
+models/
+logs/
+
+# --- Your Custom Rules for dog-breed-identification ---
+
+# 1. Ignore all contents inside the dog-breed-identification folder
+dog-breed-identification/*
+
+# 2. BUT, do NOT ignore (re-include) the specific notebook you want to keep
+!dog-breed-identification/end-to-end-dog-vision-video.ipynb
+
+# 3. And do NOT ignore the folder itself, so Git can look inside it
+!dog-breed-identification/
